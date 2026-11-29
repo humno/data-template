@@ -22,10 +22,10 @@ A setup lists its hooks by stage, each a script path inside this repo:
 `build` runs while the image is built, `install` in the new system as root, `firstboot` once as
 root after the network is up on the first boot (again on the next boot if a hook failed, so make
 it safe to run twice), `session` at the user's first login. A setup's hooks run after those of
-the setup it `extends`. Each script runs with `sh` and gets `IMPRINT_SETUP` (the resolved setup
-as a JSON file), `IMPRINT_DATA` (this repo), `IMPRINT_PERSONAL` (the stick's `personal/` folder)
-and `IMPRINT_STAGE`. Try one with `imprint hooks run firstboot example`.
+the setup it `extends`. Each script runs with `sh` and gets `HUMNO_SETUP` (the resolved setup
+as a JSON file), `HUMNO_DATA` (this repo), `HUMNO_PERSONAL` (the stick's `personal/` folder)
+and `HUMNO_STAGE`. Try one with `humno hooks run firstboot example`.
 
-Today `imprint hooks install-firstboot` sets up the firstboot stage in an installed system, and
-`imprint hooks run` runs any stage by hand; the image build and the installer will run the other
-stages themselves once they are ported to imprint.
+Today `humno hooks install-firstboot` sets up the firstboot stage in an installed system, and
+`humno hooks run` runs any stage by hand; the image build and the installer will run the other
+stages themselves once they are ported to humno.

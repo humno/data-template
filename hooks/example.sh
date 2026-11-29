@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "example hook: stage $IMPRINT_STAGE, setup $IMPRINT_SETUP, data repo $IMPRINT_DATA"
+echo "example hook: stage $HUMNO_STAGE, setup $HUMNO_SETUP, data repo $HUMNO_DATA"
