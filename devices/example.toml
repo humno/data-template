@@ -1,0 +1,14 @@
+setup = "example"
+
+[apps]
+add = ["visual-studio-code"]
+remove = ["firefox"]
+
+[packages]
+pacman = ["htop"]
+
+[services]
+system = ["sshd.service"]
+
+[files]
+keep = ["/etc/pacman.conf"]
