@@ -11,9 +11,17 @@ An example data repo for humno. Fork it, or point humno at your own with humno d
 - `dotfiles/<window manager>/`: the configuration copied into the user's home.
 - `hooks/`: shell scripts a setup runs at one stage of building or installing a system.
   `example.sh` only prints what it was given; `example.toml` runs it at the first boot.
+- `devices/<device>.toml`: one overlay per device for [`humno-setup`](https://github.com/humno/setup): the setup
+  the device follows and what it adds or removes against it. `humno-setup keep` writes it, `humno-setup init`
+  adds the device's `age_recipient`; a device without one follows its setup as it is. `example.toml` adds VS Code
+  and `htop`, drops Firefox, and keeps an enabled `sshd` and an edited `/etc/pacman.conf`.
+- `settings/<app>/<path>`: the settings `humno-setup` carries between devices with chezmoi, one copy per file
+  whatever the OS, keyed by the catalog app and the path inside its location; a secret the catalog lists in
+  `files.encrypted` is stored as `<path>.age`, encrypted to every device's recipient. `git/.gitconfig` is Git's
+  settings file.
 
-A setup may `extends` another setup of this repo. Secrets never go here: Wi-Fi passwords and
-Tailscale keys stay in the stick's `personal/` folder.
+A setup may `extends` another setup of this repo. No secret goes here in plain text: Wi-Fi passwords and
+Tailscale keys stay in the stick's `personal/` folder, and a secret setting is only ever stored age-encrypted.
 
 ## Hooks
 
