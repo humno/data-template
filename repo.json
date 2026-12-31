@@ -1,7 +1,12 @@
 {
-  "format": 2,
+  "format": 4,
   "name": "data-template",
   "importName": "data-template",
-  "homes": [{ "provider": "github", "account": "humno" }],
+  "homes": [
+    {
+      "provider": "github",
+      "account": "humno"
+    }
+  ],
   "description": "An example humno data repo: one setup, empty catalog and tags, default dotfiles"
 }
