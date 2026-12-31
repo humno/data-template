@@ -1,4 +1,4 @@
-# humno/data-template
+# data-template
 
 An example data repo for humno. Fork it, or point humno at your own with humno data use owner/repo.
 
